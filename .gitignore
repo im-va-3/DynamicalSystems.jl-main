@@ -1,0 +1,12 @@
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+docs/build
+update*
+Manifest.toml
+*.scss
+*.css
+*style.jl
+*.png
+*.mp4
+*.gif

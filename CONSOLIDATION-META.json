@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../consolidation/schemas/project-meta.schema.json",
+  "commands": {
+    "build": null,
+    "reason": "The portfolio layer does not guess commands for heterogeneous upstream projects.",
+    "smoke": null,
+    "status": "command-not-configured",
+    "test": null
+  },
+  "language": [
+    "Julia"
+  ],
+  "license": null,
+  "name": "DynamicalSystems.jl-main",
+  "notes": [
+    "The source checkout remains the provenance and update source for this snapshot.",
+    "Consolidation improvements are represented by the flat category layout, provenance metadata, and shared validation contracts.",
+    "License names and terms must be verified from the copied project files; this exporter does not infer a license."
+  ],
+  "origin_url": null,
+  "schema_version": "1.0",
+  "snapshot": {
+    "category": "11-dynamical-systems-and-time-series",
+    "copied_bytes": 1578686,
+    "copied_files": 59,
+    "date": "2026-08-25",
+    "excluded_directories": [],
+    "excluded_files": [],
+    "folder": "DynamicalSystems.jl-main",
+    "kind": "independent-code-snapshot",
+    "skipped_symlinks": [],
+    "source_checkout_preserved": true,
+    "source_level_changes": false,
+    "topic": "chaotic-and-nonlinear-dynamics"
+  },
+  "source_path": "11-dynamical-systems-and-time-series/chaotic-and-nonlinear-dynamics/DynamicalSystems.jl-main",
+  "status": "artifact"
+}
